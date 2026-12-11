@@ -9,6 +9,8 @@
 </head>
 
 <body>
+<!-- Keyboard users can bypass repeated navigation. -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- Main Website Header -->
 <header class="site-header">
@@ -17,19 +19,19 @@
         <p>Understanding modern computing</p>
     </div>
 
-    <nav class="nav-bar" aria-label="Main Navigation">
+    <nav class="site-nav" aria-label="Main Navigation">
         <ul class="nav-bar">
             <li><a href="index.html">Home</a></li>
             <li><a href="history.html">History</a></li>
             <li><a href="types.html">Server Types</a></li>
             <li><a href="concepts.html">Key Concepts</a></li>
-            <li><a href="resources.html" class="active">Resources</a></li>
+            <li><a href="resources.html" class="active" aria-current="page">Resources</a></li>
             <li><a href="quiz.html">Server Quiz</a></li>
             <li><a href="about.html">About</a></li>
         </ul>
     </nav>
 </header>
-<main>
+<main id="main-content">
     <!--Page Introduction-->
     <section class="page-banner">
         <p class="label">Research</p>
@@ -49,7 +51,8 @@
             <h2>References</h2>
         </div>
 
-        <div class="reference-list">
+        <div class="reference-list"><article class="reference-entry"><p>MDN Web Docs. (n.d.). <em>What is a web server?</em> <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server">https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server</a></p></article>
+            <article class="reference-entry"><p>Mell, P., &amp; Grance, T. (2011). <em>The NIST definition of cloud computing (SP 800-145).</em> National Institute of Standards and Technology. <a href="https://csrc.nist.gov/pubs/sp/800/145/final">https://csrc.nist.gov/pubs/sp/800/145/final</a></p></article>
             <article class="reference-entry">
                 <p>
                     CERN. (n.d.). <em>A short history of the Web</em>
@@ -100,7 +103,7 @@
 
             <article class="reference-entry">
                 <p>
-                   Google Cloud. (n.d.).
+                    Google Cloud. (n.d.).
                     <em>What is a Virtual Server?</em>
                     <a href="https://cloud.google.com/learn/what-is-a-virtual-server"
                        target="_blank"
@@ -115,7 +118,7 @@
 
                     Red Hat. (n.d.).
                     <em>What is Virtualization?</em>
-                    <a href="https://www.redhat.com/topics/virtualization"
+                    <a href="https://www.redhat.com/en/topics/virtualization/what-is-virtualization"
                        target="_blank"
                        rel="noopener noreferrer">
                         https://www.redhat.com/en/topics/virtualization/what-is-virtualization
@@ -150,7 +153,7 @@
             <article class="resource-card">
                 <h3>Different Server Types</h3>
                 <p>
-                     Server Types explaining how servers work and how different
+                    Server Types explaining how servers work and how different
                     each server type works.
                 </p>
 
@@ -170,8 +173,27 @@
     <div class="back-to-top">
         <a href="#">Back to Top ↑</a>
     </div>
-</main>
+    <section class="content-section"><h2>Source and Image Notes</h2><p>CERN supports the dated Web milestones; MDN supports web-server operation; Red Hat supports the virtualization explanation; NIST defines cloud computing. Other links provide further reading. The two local SVG images are original explanatory illustrations created for this project; they are not historical photographs.</p></section></main>
 
+<footer class="footer">
+    <div>
+        <h2>Understanding Computer Servers</h2>
+        <p>A student research project about server technology.</p>
+    </div>
+
+    <div>
+        <p>
+            Class Project for
+            <a href="https://ksuweb.github.io/IT3203/"
+               target="_blank"
+               rel="noopener noreferrer">
+                IT 3203
+            </a>
+        </p>
+
+        <p>&copy; 2026 Muhammed Ndure</p>
+    </div>
+</footer>
 </body>
 
 </html>

@@ -11,6 +11,8 @@
 </head>
 
 <body>
+<!-- Keyboard users can bypass repeated navigation. -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!--Main Website Header -->
 <header class="site-header">
     <div class="logo">
@@ -19,10 +21,10 @@
     </div>
 
     <!-- Active identifiers for current page -->
-    <nav class="nav-bar" aria-label="Main Nav">
+    <nav class="site-nav" aria-label="Main Nav">
         <ul class="nav-bar">
             <li><a href="index.html">Home</a></li>
-            <li><a href="history.html" class="active">History</a></li>
+            <li><a href="history.html" class="active" aria-current="page">History</a></li>
             <li><a href="types.html">Server Types</a></li>
             <li><a href="concepts.html">Key Concepts</a></li>
             <li><a href="resources.html">References</a></li>
@@ -32,7 +34,7 @@
     </nav>
 </header>
 
-<main>
+<main id="main-content">
     <!--Page Introduction -->
     <section class="page-banner">
         <p class="label">Server History</p>
@@ -49,7 +51,7 @@
 
     <section class="content-section">
         <div class="two-column">
-            <div class="two-column">
+            <div>
 
                 <h2>Early Centralized Computing</h2>
 
@@ -61,7 +63,7 @@
 
                 <p>
                     During the 1960s and 1970s, users often accessed a central mainframe through
-                    terminals. The terminals allowed users to enter commands, but the highest processor resided on the central computer.
+                    terminals. The terminals allowed users to enter commands, but processing took place on the central computer.
                     This introduced the idea of one powerful central computer that serves multiple users.
                 </p>
 
@@ -78,12 +80,11 @@
             </div>
 
             <figure class="history-figure">
-                <img src="images/early%20mainframe.jpg"
-                alt="Early Computer Server">
+                <img src="images/computing-evolution.svg"
+                     alt="Diagram comparing centralized computing and distributed services">
 
                 <figcaption>
-                    Early mainframes that provided centralized
-                    computing resources with multiple users
+                    Original conceptual diagram: centralized computing compared with distributed services; not a historical photograph.
                 </figcaption>
             </figure>
         </div>
@@ -101,89 +102,88 @@
             </p>
         </div>
 
-        <div class="timeline"></div>
-        <article class="timeline-item">
-            <div class="timeline-date">1960s-1970s</div>
+        <div class="timeline">
+            <article class="timeline-item">
+                <div class="timeline-date">1960s-1970s</div>
 
-            <div class="timeline-content">
-                <h3>Mainframes and Time-Sharing</h3>
+                <div class="timeline-content">
+                    <h3>Mainframes and Time-Sharing</h3>
 
-                <p>
-                    Mainframes had allowed multiple users to have access
-                    to one centralized computer. Time-sharing systems
-                    were divided to compute time among different users and programs.
-                </p>
-            </div>
-        </article>
+                    <p>
+                        Mainframes had allowed multiple users to have access
+                        to one centralized computer. Time-sharing systems
+                        were divided to compute time among different users and programs.
+                    </p>
+                </div>
+            </article>
 
-        <article class="timeline-item">
-            <div class="timeline-date">1980s</div>
+            <article class="timeline-item">
+                <div class="timeline-date">1980s</div>
 
-            <div class="timeline-content">
-                <h3>Client-Server Computing</h3>
+                <div class="timeline-content">
+                    <h3>Client-Server Computing</h3>
 
-                <p>
-                    Personal computers became far more common and connected to
-                    central systems over the local networks. Client computers
-                    would request files, applications, etc. from servers.
-                </p>
-            </div>
-        </article>
-        <article class="timeline-item">
-            <div class="timeline-date">1990s</div>
+                    <p>
+                        Personal computers became far more common and connected to
+                        central systems over the local networks. Client computers
+                        would request files, applications, etc. from servers.
+                    </p>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-date">1990s</div>
 
-            <div class="timeline-content">
-                <h3>Growth of the World Wide Web</h3>
+                <div class="timeline-content">
+                    <h3>Growth of the World Wide Web</h3>
 
-                <p>
-                    The expansion of the internet created a huge need for
-                    different servers such as web, email, file, and database.
-                    Web servers allowed websites to serve multiple users around the world.
-                </p>
-            </div>
-        </article>
-        <article class="timeline-item">
-            <div class="timeline-date">2000s</div>
+                    <p>
+                        The expansion of the internet created a huge need for
+                        different servers such as web, email, file, and database.
+                        Web servers allowed websites to serve multiple users around the world.
+                    </p>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-date">2000s</div>
 
-            <div class="timeline-content">
-                <h3>Virtualization</h3>
+                <div class="timeline-content">
+                    <h3>Virtualization</h3>
 
-                <p>
-                    Virtualization allowed a single physical server to run multiple machines.
-                    Organizations would use their equipment more effectively to
-                    reduce the number of physical servers needed.
-                </p>
-            </div>
-        </article>
+                    <p>
+                        Virtualization allowed a single physical server to run multiple machines.
+                        Organizations would use their equipment more effectively to
+                        reduce the number of physical servers needed.
+                    </p>
+                </div>
+            </article>
 
-        <article class="timeline-item">
-            <div class="timeline-date">2010s</div>
+            <article class="timeline-item">
+                <div class="timeline-date">2010s</div>
 
-            <div class="timeline-content">
-                <h3>Cloud Computing</h3>
+                <div class="timeline-content">
+                    <h3>Cloud Computing</h3>
 
-                <p>
-                    Cloud providers started offering servers, storage,
-                    and different applications over the internet.
-                    It lets organizations
-                    rent computing resources rather than operating all of it themselves.
-                </p>
-            </div>
-        </article>
+                    <p>
+                        Cloud services expanded access to servers, storage,
+                        and different applications over the internet.
+                        It lets organizations
+                        rent computing resources rather than operating all of it themselves.
+                    </p>
+                </div>
+            </article>
 
-        <article class="timeline-item">
-            <div class="timeline-date">Today</div>
+            <article class="timeline-item">
+                <div class="timeline-date">Today</div>
 
-            <div class="timeline-content">
-                <h3>Modern Servers</h3>
+                <div class="timeline-content">
+                    <h3>Modern Servers</h3>
 
-                <p>
-                    Modern server infrastructure now use cloud platforms,
-                    containers, automation, distributed systems, and
-                    cutting edge computing has provided fast and efficient digital services.
-                </p>
-            </div>
-        </article>
+                    <p>
+                        Modern infrastructure combines physical machines, virtual machines, containers, and distributed services. Edge deployments place selected workloads closer to users; they complement rather than replace centralized data centers.
+                    </p>
+                </div>
+            </article>
+        </div>
     </section>
 
     <!--Comparison Table -->
@@ -193,7 +193,8 @@
             <h2>How Servers Have Changed</h2>
         </div>
 
-        <div class="table-container">
+        <!-- Keep wide tables in their own keyboard-scrollable region. -->
+        <div class="table-container" tabindex="0" role="region" aria-label="Scrollable research table">
             <table>
                 <caption>
                     Comparison of early and modern servers
@@ -246,7 +247,7 @@
 
         <p>
             The evolution of servers demonstrates how computing has changed from centralized equipment to
-            a small number of people using global services every day.
+            global services supporting users around the world.
             Modern websites, streaming platforms, games, banking systems, and cloud apps all depend
             on the server technology that's been developed over several decades.
         </p>
@@ -254,11 +255,17 @@
         <p>
             Understanding the history helps make the newer ideas
             like virtualization and cloud computing easier to understand.
-            Although server technologies are evolving over time, providing resources and services to clients.
+            Across these changes, servers continue to provide resources and services to clients.
         </p>
     </section>
 
     <!-- Previous and next page navigations -->
+    <!-- Final research: specific historical evidence and qualified conclusions. -->
+    <section class="content-section"><h2>The Web Made Server Access Global</h2>
+        <p>By the end of 1990, Tim Berners-Lee had a working web server and browser at CERN. In 1993, CERN released its Web software into the public domain, helping others adopt the technology. These events concern the Web, which is one service using the Internet; they do not mark the invention of all server computing.</p>
+        <p class="source-note">Source: <a href="https://home.cern/science/computing/the-birth-of-the-web/short-history-web/">CERN, A short history of the Web</a>. See <a href="resources.html">References</a> for the full source list.</p>
+        <h3>Why the timeline overlaps</h3><p>The decades above describe broad adoption patterns, not invention dates. Virtualization existed before its widespread use on commodity servers, and cloud offerings predate the 2010s. Mainframes also remain useful. New approaches add deployment choices rather than making every earlier system obsolete.</p>
+        <p class="source-note">Source: <a href="https://www.redhat.com/en/topics/virtualization/what-is-virtualization">Red Hat, What is virtualization?</a>. See <a href="resources.html">References</a> for the full source list.</p></section>
     <div class="page-nav">
         <a href="index.html">← Previous: Home</a>
         <a href="types.html">Next: Server Types →</a>
@@ -280,14 +287,14 @@
         <p>
             Class Project for
             <a
-                href="https://ksuweb.github.io/IT3203/"
-                target="_blank"
-                rel="noopener noreferrer"
+                    href="https://ksuweb.github.io/IT3203/"
+                    target="_blank"
+                    rel="noopener noreferrer"
             >
                 IT3203
             </a>
         </p>
-        
+
         <p>&copy; Muhammed Ndure 2026</p>
     </div>
 </footer>

@@ -9,169 +9,175 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Website Header and Main Navigation -->
-    <header class="site-header">
-        <div class="logo">
-            <a href="index.html">Server<span>CO</span></a>
-            <p>Understanding modern computing</p>
+<!-- Keyboard users can bypass repeated navigation. -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!--Website Header and Main Navigation -->
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">Server<span>CO</span></a>
+        <p>Understanding modern computing</p>
+    </div>
+
+    <nav class="site-nav">
+        <ul class="nav-bar">
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="types.html">Server Types</a></li>
+            <li><a href="concepts.html">Key Concepts</a></li>
+            <li><a href="resources.html">References</a></li>
+            <li><a href="quiz.html">Server Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content">
+    <!-- Homepage Introduction -->
+    <section class="hero" id="introduction">
+        <div class="hero-text">
+            <p class="label">IT 3203 Research Project</p>
+
+            <h1>Understanding Computer Servers</h1>
+
+            <p>
+                Computer Servers have made many of the digital services people use every day.
+                They store information,
+                host websites, run applications, and even connect users across networks.
+                This website explores and explains the history,
+                different types, key concepts, and importance of servers
+            </p>
+
+            <a href="#contents" class="button">Explore the Website</a>
         </div>
 
-        <nav class="nav-bar">
-            <ul class="nav-bar">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="history.html">History</a></li>
-                <li><a href="types.html">Server Types</a></li>
-                <li><a href="concepts.html">Key Concepts</a></li>
-                <li><a href="resources.html">References</a></li>
-                <li><a href="quiz.html">Server Quiz</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </nav>
-    </header>
+        <img
+                src="images/server%20room.jpeg"
+                alt="Rows of computers servers"
+                class="hero-image"
+        >
+    </section>
 
-    <main>
-        <!-- Homepage Introduction -->
-        <section class="hero" id="introduction">
-            <div class="hero-text">
-                <p class="label">IT 3203 Research Project</p>
+    <section class="content-section">
 
-                <h1>Understanding Computer Servers</h1>
+        <h2>Important Key Terms</h2>
 
+        <div class="card-container">
+            <article class="card">
+                <h3>Server</h3>
                 <p>
-                    Computer Servers have made many of the digital services people use every day. They store information,
-                    host websites, run applications, and even connect users across networks. This website explores and explains the history,
-                    different types, key concepts, and importance of servers
+                    A computer system that provides information, resources,
+                    or services for other computers.
                 </p>
+            </article>
 
-                <a href="#contents" class="button">Explore the Website</a>
-            </div>
+            <article class="card">
+                <h3>Client</h3>
+                <p>
+                    A device or program that requests information or service from a server.
 
-            <img
-                    src="images/server%20room.jpeg"
-                    alt="Rows of computers servers"
-                    class="hero-image"
-            >
-        </section>
+                </p>
+            </article>
 
-        <section class="content-section">
-
-            <h2>Important Key Terms</h2>
-
-            <div class="card-container">
-                <article class="card">
-                    <h3>Server</h3>
-                    <p>
-                        A computer system that provides information, resources,
-                        or services for other computers.
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3>Client</h3>
-                    <p>
-                        A device or program that requests information or service from a server.
-
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3>Cloud Computing</h3>
-                    <p>
-                        The delivery of storage, software, and resources
-                        for computing over the internet.
-                    </p>
-                </article>
-            </div>
-        </section>
-        <!--Learning objectives -->
-        <section class="content-section">
-            <div class="content-heading">
-                <p class="label">Learning Objectives</p>
-                <h2>What You Will Learn</h2>
-            </div>
-
-            <ul class="learning-list">
-                <li>Explain the purpose of a computer server.</li>
-                <li>Describe major developments in server history.</li>
-                <li>Compare common server types and their uses.</li>
-                <li>Understand virtualization, cloud computing, and security.</li>
-                <li>Apply your knowledge through a self-assessment quiz.</li>
-            </ul>
-
-            <a href="quiz.html" class="button">Test Your Knowledge</a>
-        </section>
-        <!-- Table of Contents -->
-        <section class="content-section" id="contents">
-            <h2>Table of Contents</h2>
-
-            <ol class="contents-list">
-                <li>
-                    <a href="history.html">History of Servers</a>
-                    <p>Learn how servers evolved over time.</p>
-                </li>
-
-                <li>
-                    <a href="types.html">Type of Servers</a>
-                    <p>Explore common server types and their purposes.</p>
-                </li>
-
-                <li>
-                    <a href="concepts.html">Key Concepts</a>
-                    <p>Understand important terms relating to servers.</p>
-                </li>
-
-                <li>
-                    <a href="resources.html">References and Resourcing</a>
-                    <p>View the sources and learning resources used.</p>
-                </li>
-
-                <li>
-                    <a href="about.html">About the Author and Project</a>
-                    <p>Learn more about the student and projects.</p>
-                </li>
-            </ol>
-        </section>
-
-        <!-- Required HTML table -->
-        <section class="content-section">
-            <h2>Common Server Examples</h2>
-
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Server Type</th>
-                            <th>Main Purposes</th>
-                            <th>Example Use</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-                        <tr>
-                            <td>Web Server</td>
-                            <td>Delivers website content</td>
-                            <td>Loading a webpage</td>
-                        </tr>
-
-                        <tr>
-                            <td>File Server</td>
-                            <td>Stores and shares files</td>
-                            <td>Company document storage</td>
-                        </tr>
-
-                        <tr>
-                            <td>Database Server</td>
-                            <td>Stores organized data</td>
-                            <td>Customer account information</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-        <div class="back-to-top">
-            <a href="#">Back to Top </a>
+            <article class="card">
+                <h3>Cloud Computing</h3>
+                <p>
+                    The delivery of storage, software, and resources
+                    for computing over the internet.
+                </p>
+            </article>
         </div>
-    </main>
+    </section>
+    <!--Learning objectives -->
+    <section class="content-section">
+        <div class="content-heading">
+            <p class="label">Learning Objectives</p>
+            <h2>What You Will Learn</h2>
+        </div>
+
+        <ul class="learning-list">
+            <li>Explain the purpose of a computer server.</li>
+            <li>Describe major developments in server history.</li>
+            <li>Compare common server types and their uses.</li>
+            <li>Understand virtualization, cloud computing, and security.</li>
+            <li>Apply your knowledge through a self-assessment quiz.</li>
+        </ul>
+
+        <a href="quiz.html" class="button">Test Your Knowledge</a>
+    </section>
+    <!-- Table of Contents -->
+    <section class="content-section" id="contents">
+        <h2>Table of Contents</h2>
+
+        <ol class="contents-list">
+            <li>
+                <a href="history.html">History of Servers</a>
+                <p>Learn how servers evolved over time.</p>
+            </li>
+
+            <li>
+                <a href="types.html">Type of Servers</a>
+                <p>Explore common server types and their purposes.</p>
+            </li>
+
+            <li>
+                <a href="concepts.html">Key Concepts</a>
+                <p>Understand important terms relating to servers.</p>
+            </li>
+
+            <li>
+                <a href="resources.html">References and Resourcing</a>
+                <p>View the sources and learning resources used.</p>
+            </li>
+
+            <li>
+                <a href="about.html">About the Author and Project</a>
+                <p>Learn more about the student and projects.</p>
+            </li>
+        </ol>
+    </section>
+
+    <!-- Required HTML table -->
+    <section class="content-section">
+        <h2>Common Server Examples</h2>
+
+        <!-- Keep wide tables in their own keyboard-scrollable region. -->
+        <div class="table-container" tabindex="0" role="region" aria-label="Scrollable research table">
+            <table>
+                <thead>
+                <tr>
+                    <th>Server Type</th>
+                    <th>Main Purposes</th>
+                    <th>Example Use</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <td>Web Server</td>
+                    <td>Delivers website content</td>
+                    <td>Loading a webpage</td>
+                </tr>
+
+                <tr>
+                    <td>File Server</td>
+                    <td>Stores and shares files</td>
+                    <td>Company document storage</td>
+                </tr>
+
+                <tr>
+                    <td>Database Server</td>
+                    <td>Stores organized data</td>
+                    <td>Customer account information</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="content-section"><h2>Research Overview</h2><p>A server is both a useful software role and, in everyday speech, the computer hosting that software. This distinction explains why one computer can support multiple services. The History and Server Types pages examine how access evolved and how organizations select deployment models.</p><p class="source-note">Source: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server">MDN, What is a web server?</a>. See <a href="resources.html">References</a> for the full source list.</p></section>
+    <div class="back-to-top">
+        <a href="#">Back to Top </a>
+    </div>
+</main>
 
 <footer class="footer">
     <div>

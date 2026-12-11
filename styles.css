@@ -233,7 +233,6 @@ main {
     font-weight: bold;
 }
 /* Groups the label, heading, and description */
-
 .label{
     display: inline-block;
 
@@ -316,8 +315,6 @@ td {
 }
 
 th {
-    padding: 16px;
-    text-align: left;
     background-color: #142d4c;
     color: white;
 }
@@ -344,11 +341,11 @@ tbody tr:last-child td{
     font-weight: bold;
     text-decoration: none;
 }
- .back-to-top a:hover{
-     color: #142d4c;
- }
+.back-to-top a:hover{
+    color: #142d4c;
+}
 
- /*Interior page heading */
+/*Interior page heading */
 
 .page-banner{
     margin: 40px 0 30px;
@@ -522,7 +519,7 @@ tbody tr:last-child td{
 
 .server-card h3{
     margin: 13px 0 8px;
-    color: #A9A9A9;
+    color: #142d4c;
     font-size: 21px;
 }
 
@@ -568,12 +565,11 @@ tbody tr:last-child td{
     font-size: 13px;
     font-weight: bold;
 }
-.infrastructure-card h3{
+.infrastructure-card h3, .infrastructure-card h4{
     margin-bottom: 4px;
     color: white;
 }
 .infrastructure-card h4{
-    margin-bottom: 4px;
     color:#8dd2ff;
 }
 .infrastructure-card p:last-child{
@@ -581,13 +577,6 @@ tbody tr:last-child td{
     margin-bottom: 0;
 }
 
-/* Mobile Layout for Server Types Page */
-@media (max-width: 800px) {
-    .server-grid,
-    .infrastructure-grid{
-        grid-template-columns: 1fr;
-    }
-}
 /*Key Concepts Layout */
 .concept-grid{
     display:grid;
@@ -1110,6 +1099,15 @@ tbody tr:last-child td{
     font-weight: bold;
 }
 
+/* Makes keyboard navigation visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 4px;
+}
+
 /*Quiz mobile layout */
 @media (max-width: 700px) {
     .quiz-introduction{
@@ -1130,6 +1128,13 @@ tbody tr:last-child td{
     }
 }
 
+/* Mobile Layout for Server Types Page */
+@media (max-width: 800px) {
+    .server-grid,
+    .infrastructure-grid{
+        grid-template-columns: 1fr;
+    }
+}
 
 /* Mobile Layout for New Pages */
 @media (max-width: 800px) {
@@ -1185,63 +1190,76 @@ tbody tr:last-child td{
     color: white;
 }
 
-/* Makes keyboard navigation visible */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible {
-    outline: 3px solid #b45309;
-    outline-offset: 4px;
+
+/* Responsive milestone: fluid sizing applies before either breakpoint. */
+body { background: #edf2f7; }
+main { width: min(92%, 1200px); }
+main, nav, section, article, .hero-text, .two-column > div { min-width: 0; }
+img { max-width: 100%; height: auto; }
+h1 { overflow-wrap: anywhere; }
+p, li, td, th { overflow-wrap: break-word; }
+a { color: #165f8f; }
+.button, .page-nav a, .server-icon, .question-number, .process-list li > span { background-color: #175a89; }
+.card h3, .card-number, .label, .resume-card h3, .resource-card a { color: #175a89; }
+.page-banner { background: linear-gradient(135deg, #142d4c, #235e86); }
+.page-banner .label, .quiz-introduction .label { color: #142d4c; }
+.site-header { gap: 20px; }
+.site-nav { margin-left: auto; }
+.nav-bar a { min-height: 44px; }
+.table-container { max-width: 100%; }
+table { min-width: 520px; }
+caption { padding: 12px; text-align: left; font-weight: bold; }
+input, select, button { font: inherit; }
+.choice { min-height: 48px; }
+.choice input { width: 20px; height: 20px; vertical-align: middle; }
+input[type=text], select, button { min-height: 48px; }
+.results-panel { scroll-margin-top: 100px; }
+.individual-result h4 { color: #142d4c; }
+.skip-link { position: absolute; left: 12px; top: -100px; z-index: 10000; background: white; padding: 12px; }
+.skip-link:focus { top: 10px; }
+/* Tablet: stack navigation above content and reduce three columns to two. */
+@media (max-width: 1000px) {
+    .site-header { position: static; flex-direction: column; align-items: flex-start; }
+    .site-nav { width: 100%; margin: 0; }
+    .nav-bar { gap: 4px; }
+    .hero { gap: 24px; padding: 30px; }
+    .hero h1, .page-banner h1 { font-size: 36px; }
+    .infrastructure-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .two-column { grid-template-columns: 1fr; gap: 24px; }
+    .quiz-introduction { gap: 20px; padding: 24px; }
+    .results-panel { scroll-margin-top: 16px; }
+}
+/* Phone: single-column reading, visible two-column menu, full-width actions. */
+@media (max-width: 600px) {
+    main, .quiz-page { width: calc(100% - 24px); }
+    .site-header { padding: 12px; gap: 12px; }
+    .nav-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+    .nav-bar a { padding: 10px 8px; font-size: 15px; }
+    .hero { flex-direction: column; align-items: stretch; margin: 20px 0; padding: 20px; gap: 20px; }
+    .hero h1, .page-banner h1 { font-size: 30px; }
+    .hero-image { width: 100%; }
+    .content-section, .page-banner, .contact-box { margin: 20px 0; padding: 20px; }
+    .card-container, .server-grid, .concept-grid, .infrastructure-grid, .resource-grid,
+    .resume-grid, .about-layout, .result-summary { grid-template-columns: minmax(0, 1fr); }
+    .server-card, .concept-card, .resume-card { padding: 18px; }
+    .timeline { padding-left: 15px; }
+    .timeline-item { grid-template-columns: 1fr; gap: 6px; padding: 16px; }
+    .timeline-item::before { left: -25px; }
+    th, td { padding: 12px; }
+    .page-nav, .contact-buttons, .quiz-introduction, .quiz-button, .footer { flex-direction: column; align-items: stretch; }
+    .page-nav a { text-align: center; }
+    .quiz-page { margin: 20px auto; }
+    .quiz-introduction { padding: 20px; }
+    .timer-box { min-width: 0; }
+    .question-card { padding: 18px; }
+    .question-card legend { font-size: 17px; }
+    .quiz-button button { width: 100%; }
+    .results-panel { padding: 18px; }
+    .footer { gap: 16px; padding: 24px 16px; }
+}
+/* Respect a user's reduced-motion setting. */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
 }
 
-/* Adjusts layout for phones and smaller screens */
-@media (max-width: 800px) {
-    .header,
-    .hero {
-        position: static;
-        flex-direction: column;
-    }
-
-    .nav-bar {
-        justify-content: center;
-    }
-
-    .hero {
-        padding: 30px;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    .hero-image {
-        width: 100%;
-    }
-
-    .card-container {
-        grid-template-columns: 1fr;
-    }
-    .page-banner {
-        padding: 30px;
-    }
-
-    .page-banner h1{
-        font-size: 34px;
-    }
-    .two-column{
-        grid-template-columns: 1fr;
-    }
-
-    .timeline-item{
-        grid-template-columns: 1fr;
-        gap: 5px;
-    }
-
-    .page-nav{
-        flex-direction: column;
-    }
-    .footer{
-        flex-direction: column;
-        text-align: center;
-    }
-}

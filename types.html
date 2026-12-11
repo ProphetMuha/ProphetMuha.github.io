@@ -4,264 +4,277 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Server Types | ServerCO</title>
-        <link rel="stylesheet" href="styles.css">
+    <title>Server Types | ServerCO</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <!-- Main Website Header -->
-    <header class="site-header">
-        <div class="logo">
-            <a href="index.html">Server<span>CO</span></a>
-            <p>Understanding modern computing</p>
-        </div>
+<!-- Keyboard users can bypass repeated navigation. -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- Main Website Header -->
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">Server<span>CO</span></a>
+        <p>Understanding modern computing</p>
+    </div>
 
-        <nav class="navbar" aria-label="Main Navigation">
-            <ul class="nav-bar">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="history.html">History</a></li>
+    <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-bar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="history.html">History</a></li>
 
-                <!-- Active Identifiers for The Current Page -->
-                <li>
-                    <a href="types.html" class="active">Server Types</a>
-                </li>
+            <!-- Active Identifiers for The Current Page -->
+            <li>
+                <a href="types.html" class="active" aria-current="page">Server Types</a>
+            </li>
 
-                <li><a href="concepts.html">Key Concepts</a></li>
-                <li><a href="resources.html">References</a></li>
-                <li><a href="quiz.html">Server Quiz</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </nav>
-    </header>
+            <li><a href="concepts.html">Key Concepts</a></li>
+            <li><a href="resources.html">References</a></li>
+            <li><a href="quiz.html">Server Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <main>
-        <!--Page Introduction-->
-        <section class="page-banner">
-            <p class="label">Server Types</p>
-            <h1>Different Types of Computer Servers</h1>
+<main id="main-content">
+    <!--Page Introduction-->
+    <section class="page-banner">
+        <p class="label">Server Types</p>
+        <h1>Different Types of Computer Servers</h1>
+
+        <p>
+            Servers are mainly designed to perform different tasks.
+            Some deliver websites, while others manage files, emails,
+            applications, databases, etc. A single server can also perform multiple
+            tasks at once.
+        </p>
+    </section>
+
+    <!-- Main Server Categories -->
+    <section class="content-section">
+        <div class="content-heading">
+            <p class="label">Common Categories</p>
+            <h2>What Services Do Servers Provide?</h2>
 
             <p>
-                Servers are mainly designed to perform different tasks.
-                Some deliver websites, while others manage files, emails,
-                applications, databases, etc. A single server can also perform multiple
-                tasks at once.
+                The following are some of the most common types of servers
+                used by individuals and organizations.
             </p>
-        </section>
+        </div>
 
-        <!-- Main Server Categories -->
-        <section class="content-section">
-            <div class="content-heading">
-                <p class="label">Common Categories</p>
-                <h2>What Services Do Servers Provide?</h2>
+
+        <div class="server-grid">
+            <article class="server-card">
+                <div class="server-icon">WEB</div>
+
+                <h3>Web Server</h3>
 
                 <p>
-                    The following are some of the most common types of servers
-                    used by individuals and organizations.
+                    A web server stores and delivers website content to
+                    a user's browser. This can include HTML files, stylesheets,
+                    images, scripts, and videos.
                 </p>
-            </div>
 
+                <p class="server-example">
+                    <strong>Example:</strong> Apache HTTP Server and Nginx
+                </p>
+            </article>
 
-            <div class="server-grid">
-                <article class="server-card">
-                    <div class="server-icon">WEB</div>
+            <article class="server-card">
+                <div class="server-icon">DB</div>
 
-                    <h3>Web Server</h3>
-
-                    <p>
-                        A web server stores and delivers website content to
-                        a user's browser. This can include HTML files, stylesheets,
-                        images, scripts, and videos.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example:</strong> Apache HTTP Server and Nginx
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">DB</div>
-
-                    <h3>Database Server</h3>
-
-                    <p>
-                        A database stores and manages organized collections of information.
-                        Applications communicate with them to create, search, update, and delete records.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example:</strong> Oracle Database, MySQL, and Microsoft SQL Server
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">MAIL</div>
-
-                    <h3>Mail Server</h3>
-
-                    <p>
-                        A mail server sends, receives, and stores email
-                        messages.It helps messages travel between senders ands
-                        recipients over a network.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example use:</strong> Managing an organization's email accounts
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">APP</div>
-
-                    <h3>Application Server</h3>
-
-                    <p>
-                        An application server runs programs and preforms
-                        processing for client devices.It's often used to connect the
-                        user-face portion of the application to the database.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example Use:</strong> Processing an online shopping order.
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">GAME</div>
-
-                    <h3>Game Server</h3>
-                    <p>
-                        A game server manages a multiplayer gaming session.
-                        It also tracks player locations,actions,
-                        scores,and other gaming information.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example Use:</strong> Inviting a friend to a
-                        multiplayer gaming lobby.
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">DNS</div>
-
-                    <h3>DNS Server</h3>
-
-                    <p>
-                        A DNS server helps translate human-readable domain names
-                        into IP addresses that computers can use to locate resources
-                        on a network.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example Use:</strong> Finding an IP address associated
-                        with a website.
-                    </p>
-                </article>
-
-                <article class="server-card">
-                    <div class="server-icon">PROXY</div>
-
-                    <h3>Proxy Server</h3>
-
-                    <p>
-                        A proxy server acts as an intermediary between a client and server.
-                        It can improve security, filter traffic, or protect user information.
-                    </p>
-
-                    <p class="server-example">
-                        <strong>Example Use:</strong> Controlling access to websites on an organization's network.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-        <!-- Explains how different server roles cooperate -->
-        <section class="content-section">
-            <div class="content-heading">
-                <p class="label">Real-World Application</p>
-                <h2>How Servers Work Together</h2>
+                <h3>Database Server</h3>
 
                 <p>
-                    An online store can use several server roles to complete
-                    a customer's purchase.
+                    A database stores and manages organized collections of information.
+                    Applications communicate with them to create, search, update, and delete records.
                 </p>
-            </div>
 
-            <div class="table-container">
-                <table>
-                    <caption>Server roles in an online shopping system</caption>
+                <p class="server-example">
+                    <strong>Example:</strong> Oracle Database, MySQL, and Microsoft SQL Server
+                </p>
+            </article>
 
-                    <thead>
-                    <tr>
-                        <th scope="col">Server Role</th>
-                        <th scope="col">Job in the Purchase</th>
-                    </tr>
-                    </thead>
+            <article class="server-card">
+                <div class="server-icon">MAIL</div>
 
-                    <tbody>
-                    <tr>
-                        <th scope="row">Web server</th>
-                        <td>Delivers website content to the browser.</td>
-                    </tr>
+                <h3>Mail Server</h3>
 
-                    <tr>
-                        <th scope="row">Application server</th>
-                        <td>Processes shopping-cart and checkout requests.</td>
-                    </tr>
+                <p>
+                    A mail server sends, receives, and stores email
+                    messages. It helps messages travel between senders and
+                    recipients over a network.
+                </p>
 
-                    <tr>
-                        <th scope="row">Database server</th>
-                        <td>Stores product, customer, and order records.</td>
-                    </tr>
+                <p class="server-example">
+                    <strong>Example use:</strong> Managing an organization's email accounts
+                </p>
+            </article>
 
-                    <tr>
-                        <th scope="row">Mail server</th>
-                        <td>Send the customer an order confirmation.</td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
+            <article class="server-card">
+                <div class="server-icon">APP</div>
 
-            <p class="information-note">
-                These are server roles, not necessarily separate physical computers.
-                An organization can combine roles or distribute them across
-                multiple systems.
-            </p>
+                <h3>Application Server</h3>
 
-            <!-- Add a citation to the source you use for this explanation. -->
-        </section>
+                <p>
+                    An application server runs programs and performs
+                    processing for client devices. It's often used to connect the
+                    user-facing portion of the application to the database.
+                </p>
 
-        <!-- Links between pages-->
-        <div class="page-nav">
-            <a href="history.html">← Previous: History</a>
-            <a href="concepts.html">Next: Key Concepts →</a>
+                <p class="server-example">
+                    <strong>Example Use:</strong> Processing an online shopping order.
+                </p>
+            </article>
+
+            <article class="server-card">
+                <div class="server-icon">GAME</div>
+
+                <h3>Game Server</h3>
+                <p>
+                    A game server manages a multiplayer gaming session.
+                    It also tracks player locations,actions,
+                    scores,and other gaming information.
+                </p>
+
+                <p class="server-example">
+                    <strong>Example Use:</strong> Inviting a friend to a
+                    multiplayer gaming lobby.
+                </p>
+            </article>
+
+            <article class="server-card">
+                <div class="server-icon">DNS</div>
+
+                <h3>DNS Server</h3>
+
+                <p>
+                    A DNS server helps translate human-readable domain names
+                    into IP addresses that computers can use to locate resources
+                    on a network.
+                </p>
+
+                <p class="server-example">
+                    <strong>Example Use:</strong> Finding an IP address associated
+                    with a website.
+                </p>
+            </article>
+
+            <article class="server-card">
+                <div class="server-icon">PROXY</div>
+
+                <h3>Proxy Server</h3>
+
+                <p>
+                    A proxy server acts as an intermediary between a client and server.
+                    It can improve security, filter traffic, or protect user information.
+                </p>
+
+                <p class="server-example">
+                    <strong>Example Use:</strong> Controlling access to websites on an organization's network.
+                </p>
+            </article>
         </div>
+    </section>
 
-        <div class="back-to-top">
-            <a href="#">Back to top ↑</a>
-        </div>
+    <!-- Explains how different server roles cooperate -->
+    <section class="content-section">
+        <div class="content-heading">
+            <p class="label">Real-World Application</p>
+            <h2>How Servers Work Together</h2>
 
-    </main>
-
-    <!-- Required class project footer -->
-    <footer class="footer">
-        <div>
-            <h2>Understanding Computer Servers</h2>
-            <p>A student research project about servers.</p>
-        </div>
-
-        <div>
             <p>
-                Class Project for
-                <a href="https://ksuweb.github.io/IT3203/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    IT 3203
-                </a>
+                An online store can use several server roles to complete
+                a customer's purchase.
             </p>
-
-            <p>&copy; 2026 Muhammed Ndure</p>
         </div>
-    </footer>
+
+        <!-- Keep wide tables in their own keyboard-scrollable region. -->
+        <div class="table-container" tabindex="0" role="region" aria-label="Scrollable research table">
+            <table>
+                <caption>Server roles in an online shopping system</caption>
+
+                <thead>
+                <tr>
+                    <th scope="col">Server Role</th>
+                    <th scope="col">Job in the Purchase</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <th scope="row">Web server</th>
+                    <td>Delivers website content to the browser.</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Application server</th>
+                    <td>Processes shopping-cart and checkout requests.</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Database server</th>
+                    <td>Stores product, customer, and order records.</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Mail server</th>
+                    <td>Send the customer an order confirmation.</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="information-note">
+            These are server roles, not necessarily separate physical computers.
+            An organization can combine roles or distribute them across
+            multiple systems.
+        </p>
+
+        <p class="source-note">Source: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server">MDN, What is a web server?</a>. See <a href="resources.html">References</a> for the full source list.</p>
+    </section>
+
+    <!-- Links between pages-->
+    <!-- Compare deployment models separately from functional server roles. -->
+    <section class="content-section"><h2>Physical, Virtual, and Cloud Deployment</h2>
+        <p>A server's role describes its job. Its deployment model describes how computing capacity is supplied. A web server can run directly on dedicated hardware, inside a virtual machine, or on rented cloud infrastructure.</p>
+        <div class="table-container" tabindex="0" role="region" aria-label="Deployment comparison"><table><caption>Deployment choices and tradeoffs</caption><thead><tr><th scope="col">Model</th><th scope="col">Benefit</th><th scope="col">Tradeoff</th></tr></thead><tbody>
+        <tr><th scope="row">Physical</th><td>Direct control of dedicated hardware</td><td>Equipment, maintenance, and replacement remain the owner's responsibility</td></tr>
+        <tr><th scope="row">Virtual</th><td>A hypervisor allocates one host's resources to separate virtual machines</td><td>Shared host capacity must be monitored; host failure can affect several VMs</td></tr>
+        <tr><th scope="row">Cloud</th><td>Resources can be provisioned and released on demand</td><td>Costs, network access, configuration, and provider dependence need planning</td></tr></tbody></table></div>
+        <p class="source-note">Source: <a href="https://www.redhat.com/en/topics/virtualization/what-is-virtualization">Red Hat, What is virtualization?</a>. See <a href="resources.html">References</a> for the full source list.</p><p class="source-note">Source: <a href="https://csrc.nist.gov/pubs/sp/800/145/final">NIST SP 800-145</a>. See <a href="resources.html">References</a> for the full source list.</p>
+        <h3>Applying the comparison to an online store</h3><p>For a small store, one machine can serve static pages and run application logic. As demand grows, separating the application and database allows each workload to receive capacity independently. This is a design example, not a requirement for every store. More components also create more monitoring, backup, and configuration work.</p>
+        <p class="source-note">Source: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server">MDN, What is a web server?</a>. See <a href="resources.html">References</a> for the full source list.</p></section>
+    <div class="page-nav">
+        <a href="history.html">← Previous: History</a>
+        <a href="concepts.html">Next: Key Concepts →</a>
+    </div>
+
+    <div class="back-to-top">
+        <a href="#">Back to top ↑</a>
+    </div>
+
+</main>
+
+<!-- Required class project footer -->
+<footer class="footer">
+    <div>
+        <h2>Understanding Computer Servers</h2>
+        <p>A student research project about servers.</p>
+    </div>
+
+    <div>
+        <p>
+            Class Project for
+            <a href="https://ksuweb.github.io/IT3203/"
+               target="_blank"
+               rel="noopener noreferrer">
+                IT 3203
+            </a>
+        </p>
+
+        <p>&copy; 2026 Muhammed Ndure</p>
+    </div>
+</footer>
 </body>
 </html>
